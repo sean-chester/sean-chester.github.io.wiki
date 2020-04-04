@@ -1,1 +1,1 @@
-[University of Victora](https://www.uvic.ca/) | [Department of Computer Science](https://www.uvic.ca/engineering/computerscience/index.php) | [Sean Chester](http://sean-chester.github.io/)
+[University of Victoria](https://www.uvic.ca/) | [Department of Computer Science](https://www.uvic.ca/engineering/computerscience/index.php) | [Sean Chester](http://sean-chester.github.io/)
