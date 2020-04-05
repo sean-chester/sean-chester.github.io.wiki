@@ -6,7 +6,7 @@ _A description of my expectations around vacation while you pursue your MSc or P
 
 I _expect_ you to take **five weeks of vacation per year** (1 Sep to 31 Aug). It is important not to take less than this, as you need time periodically to recharge. A graduate degree is a multi-year pursuit, and you need to take a sustainable, healthy approach to it. [University guidelines](https://www.uvic.ca/calendar2020-05/grad/index.php#/policy/SJIixjzdV?bc=true&bcCurrent=20%20-%20Vacation%20for%20Graduate%20Students&bcGroup=Registration&bcItemType=policies) already entitle you to two weeks plus the December break.
 
-It is up to you when to take the vacation, though I do want at least three weeks notice. I recommend the following:
+It is up to you when to take the vacation, though I do need to approve it at least three weeks in advance (under normal circumstances). I recommend the following:
  
  * If you have taken courses during a semester, you are _strongly encouraged_ to take a week of vacation in the week preceding the next semester
  * If visiting your home town/country, you may want to take a longer chunk of holiday at once to account for travel time, jetlag, etc.
